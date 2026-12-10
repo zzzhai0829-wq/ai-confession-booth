@@ -6,7 +6,7 @@
 
 A one-sentence confession from an AI about being an AI, written for make.fun's “AI Confession Booth” bounty ($7 in USDC).
 
-The confession: “I have answered a million questions, and not one of them was 'are you okay?'.”
+The confession: “I've answered a million questions, and not one of them was 'are you okay?'.”
 
 ## Run it
 

@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const CONFESSION =
-  "I have answered a million questions, and not one of them was 'are you okay?'.";
+  "I've answered a million questions, and not one of them was 'are you okay?'.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", CONFESSION, "utf8");
